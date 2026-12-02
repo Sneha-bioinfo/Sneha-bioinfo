@@ -1,10 +1,10 @@
-🙋‍♀️ Hi, I'm Sneha. I'm a curious and passionate Bioinformatics and Technology professional. I'm currently pursuing a PhD in Bioinformatics, for which I'm upskilling in Biostatistics. On the side, I'm always trying to learn and leverage new technologies. I enjoy learning new tech stuffs, as the end-product that comes after the learning curve simply gives me a lot of joy and motivation to keep going further. I am a big supporter of open-source projects for STEM, so that meaningful work is always accessible to the greater community out here. So let's connect to work on some meaningful Bio-It project or just any cool tech project! Let's simply bring some ideas to life and start making contributions to the fantastic tech community out there! 😎
+🙋‍♀️ Hi, I'm Sneha. I'm a curious Bioinformatician. I'm currently pursuing a PhD in Bioinformatics, dealing with some cool cool Human Gut Microbiome data and other multi-omcis datasets. On the side, I like to learn and leverage new technologies. I am a big supporter of open-source projects for STEM, so that meaningful work is always accessible to the greater community out there. So let's connect to work on some cool projects or let's simply bring some ideas to life and start making contributions to the fantastic tech community out there! Outside work, I love traveling. 😎 
 
 
 👩‍💻 **My Website** [Sneha Portfolio](https://sneha-bioinfo.github.io/Sneha_portfolio/)
 
 
-📧 **Mail** snehadas09764@gmail.com
+📧 **Mail** snehadas09764@gmail.com 
 
 
 <!---
